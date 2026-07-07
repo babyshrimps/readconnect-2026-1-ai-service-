@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "487789133240",
+    "project_id": "readconnect-3fae3",
+    "storage_bucket": "readconnect-3fae3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:487789133240:android:7d7c36891505dd2638a34d",
+        "android_client_info": {
+          "package_name": "com.readconnect.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA8H9vPqvgYbytR_tlvSXiFcfBPIzYkvMc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
